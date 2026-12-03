@@ -1,1 +1,1 @@
-# frameworks-for-evaluating-influencer-marketing-in-travel
+# Frameworks for Evaluating Influencer Marketing in Travel
